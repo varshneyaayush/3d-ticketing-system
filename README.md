@@ -1,6 +1,6 @@
-# ORBITIX
+# Vantage
 
-**ORBITIX** is a next-generation interactive 3D event and arena ticket booking platform built with Next.js, React Three Fiber, Three.js, and Tailwind CSS.
+**VANTAGE** is a next-generation interactive 3D event and arena ticket booking platform built with Next.js, React Three Fiber, Three.js, and Tailwind CSS.
 
 Explore full-scale 3D venues, inspect individual seats, preview first-person views from any seat, and complete bookings with timed holds and digital QR e-tickets.
 
