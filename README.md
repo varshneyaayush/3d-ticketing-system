@@ -6,7 +6,7 @@ Explore full-scale 3D venues, inspect individual seats, preview first-person vie
 
 ---
 
-**Live website** : https://orbitix.embarko.app/
+**Live website** : [https://orbitix.embarko.app/](https://3d-ticketing-system.vercel.app/)
 
 ---
 
